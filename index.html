@@ -47,19 +47,19 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
 .hero h1{margin:0;font-size:calc(6.4*var(--u));line-height:1.05;font-weight:900;color:#fff;text-shadow:0 calc(.5*var(--u)) 0 #7a0f0d}
 .hero p{margin:0;font-size:calc(2.3*var(--u));font-weight:700;color:#fff3d6}
 .demo{position:relative;flex:1 1 0;min-height:calc(9*var(--u));max-height:calc(26*var(--u));width:auto;aspect-ratio:1;margin:calc(.6*var(--u)) 0;border-radius:calc(1.6*var(--u));overflow:hidden;border:calc(.6*var(--u)) solid var(--gold);transform:rotate(-3deg);box-shadow:0 calc(.8*var(--u)) calc(2*var(--u)) #0005}
-.credit{font-size:calc(1.6*var(--u));color:#ffe3c4}
+.credit{font-size:max(12px,calc(1.6*var(--u)));color:#ffe3c4}
 .link{background:none;text-decoration:underline;color:#fff;font-weight:700;padding:0}
-.set{background:var(--panel);border-radius:calc(1.8*var(--u));padding:calc(1.6*var(--u)) calc(2.2*var(--u));display:flex;flex-direction:column;gap:calc(.9*var(--u));justify-content:center}
+.set{background:var(--panel);border-radius:calc(1.8*var(--u));padding:calc(2*var(--u)) calc(2.6*var(--u));display:flex;flex-direction:column;gap:calc(1.2*var(--u));justify-content:center}
 .opt{display:grid;grid-template-columns:calc(11*var(--u)) 1fr;align-items:center;gap:calc(1*var(--u))}
 .opt>b{font-size:calc(2.1*var(--u))}
-.seg{display:flex;gap:calc(.8*var(--u));flex-wrap:wrap}
+.seg{display:flex;gap:max(6px,calc(.8*var(--u)));flex-wrap:wrap}
 .seg.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.stp{display:flex;align-items:center;gap:calc(.8*var(--u))}
+.stp{display:flex;align-items:center;gap:max(6px,calc(.8*var(--u)))}
 .stp.dim{opacity:.45}
-.tcol{display:flex;flex-direction:column;gap:calc(.6*var(--u))}
+.tcol{display:flex;flex-direction:column;gap:max(8px,calc(.8*var(--u)))}
 .stp button{flex:none;width:calc(5*var(--u));height:calc(4.2*var(--u));min-width:40px;min-height:36px;border-radius:calc(1*var(--u));background:var(--soft);font-size:calc(2.8*var(--u));font-weight:900;line-height:1}
 .stp output{flex:none;min-width:calc(7*var(--u));text-align:center;font-weight:900;font-size:calc(2.2*var(--u))}
-.stp input{flex:1;-webkit-appearance:none;appearance:none;background:none;height:calc(4.2*var(--u));min-height:30px;margin:0}
+.stp input{flex:1;-webkit-appearance:none;appearance:none;background:none;height:calc(4.2*var(--u));min-height:36px;margin:0}
 .stp input::-webkit-slider-runnable-track{height:calc(1*var(--u));border-radius:99px;background:var(--soft)}
 .stp input::-moz-range-track{height:calc(1*var(--u));border-radius:99px;background:var(--soft)}
 .stp input::-webkit-slider-thumb{-webkit-appearance:none;width:calc(3.6*var(--u));height:calc(3.6*var(--u));min-width:26px;min-height:26px;border-radius:50%;background:var(--stage);border:3px solid var(--gold);margin-top:calc(-1.3*var(--u))}
@@ -68,12 +68,55 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
 .seg button[aria-checked=true]{background:var(--stage);color:#fff;box-shadow:inset 0 0 0 calc(.35*var(--u)) var(--gold)}
 .opt.off{opacity:.4;pointer-events:none}
 .set .go{margin-top:calc(.3*var(--u));font-size:calc(3.2*var(--u));padding-block:calc(.9*var(--u))}
-.row2{display:flex;gap:calc(.7*var(--u));align-items:center;justify-content:center}
+.row2{display:flex;gap:max(8px,calc(.7*var(--u)));align-items:center;justify-content:center}
 .row2 .icon{min-width:36px;min-height:36px;width:calc(5*var(--u));height:calc(5*var(--u))}
 .row2 .lic{flex:none;color:var(--ink);white-space:nowrap;min-height:36px!important;padding-inline:calc(1.3*var(--u))!important;font-size:calc(1.9*var(--u));font-weight:700;background:var(--soft);border-radius:calc(1*var(--u));padding:calc(1*var(--u));min-height:40px}
-.stage.p #home .h{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:calc(1.6*var(--u))}
 .hero{min-height:0}
-.stage.p .hero h1{font-size:calc(5.6*var(--u))}
+.sumh{font-size:calc(2.2*var(--u))}
+.sum{display:flex;flex-direction:column;gap:calc(.5*var(--u))}
+.sr{display:flex;justify-content:space-between;gap:calc(1*var(--u));font-size:calc(2*var(--u));padding-bottom:calc(.5*var(--u));border-bottom:1px solid var(--soft)}
+.sr span{color:var(--mut);font-weight:500}.sr b{font-weight:900}
+.setb{display:flex;align-items:center;justify-content:center;gap:calc(.8*var(--u));font-size:calc(2.1*var(--u));font-weight:900;background:var(--soft);border-radius:calc(1.2*var(--u));padding:calc(.8*var(--u));min-height:44px}
+.setb svg{width:calc(2.6*var(--u));height:calc(2.6*var(--u))}
+.set .row2{margin-top:calc(.2*var(--u))}
+.sheet{position:absolute;inset:0;z-index:30;background:#0008;display:grid;place-items:center;padding:calc(2*var(--u))}
+.sheet[hidden]{display:none}
+.sheetIn{background:var(--panel);border-radius:calc(1.8*var(--u));padding:calc(1.8*var(--u)) calc(2.2*var(--u));width:min(100%,calc(64*var(--u)));max-height:100%;overflow:hidden;overscroll-behavior:contain;display:flex;flex-direction:column;gap:calc(1.1*var(--u))}
+.shh{font-size:calc(2.6*var(--u));font-weight:900}
+.sheetIn .go{font-size:calc(2.6*var(--u));padding-block:calc(.8*var(--u))}
+.stage.p #home .h{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:calc(1.3*var(--u))}
+.stage.p .hero{gap:calc(.8*var(--u))}
+.stage.p .hero h1{font-size:calc(5*var(--u))}
+.stage.p .hero p{font-size:calc(1.8*var(--u))}
+.stage.p .demo{max-height:calc(30*var(--u));transform:rotate(-2deg)}
+.stage.p .credit{font-size:calc(1.5*var(--u))}
+.stage.p .set{padding:calc(1.6*var(--u));gap:calc(1*var(--u))}
+.stage.p .sumh{display:none}
+.stage.p .sum{flex-direction:row;flex-wrap:wrap;gap:calc(.6*var(--u))}
+.stage.p .sr{border:0;padding:calc(.3*var(--u)) calc(1*var(--u));background:var(--soft);border-radius:99px;font-size:calc(1.6*var(--u))}
+.stage.p .sr span{display:none}
+.stage.p .opt{grid-template-columns:calc(8*var(--u)) minmax(0,1fr)}
+.stage.p .opt>b{font-size:calc(1.8*var(--u))}
+.stage.p .seg button{font-size:calc(1.6*var(--u));padding-inline:calc(.3*var(--u))}
+.stage.p .row2 .lic{font-size:calc(1.7*var(--u))}
+.stage.sm .q,.stage.sm .tools small,.stage.sm .sumh{display:none}
+.stage.sm .tools button{min-height:40px}
+.stage.sm .ch .c{min-height:40px}
+.stage.sm .foot .peek{min-height:34px}
+.stage.sm .head .icon,.stage.sm .row2 .icon{min-width:34px;min-height:34px;width:34px;height:34px}
+.stage.sm .row2 .lic{min-height:34px!important;font-size:max(13px,calc(1.9*var(--u)))}
+.stage.sm .sum{flex-direction:row;flex-wrap:wrap;gap:6px}
+.stage.sm .sr{border:0;padding:3px 10px;background:var(--soft);border-radius:99px;font-size:max(12px,calc(1.6*var(--u)))}
+.stage.sm .sr span{display:none}
+.stage.sm .setb{min-height:36px;font-size:max(14px,calc(2.1*var(--u)))}
+.stage.sm .set{gap:8px;padding:12px 14px}
+.stage.sm .set .go{padding-block:6px}
+.stage.sm .sheetIn{width:min(100%,calc(80*var(--u)));padding:10px 14px;gap:8px}
+.stage.sm .seg button{font-size:max(13px,calc(1.9*var(--u)));min-height:34px}
+.stage.sm .opt>b{font-size:max(13px,calc(2.1*var(--u)))}
+.stage.sm .stp button{min-height:34px}
+.stage.p .stp button{width:calc(4*var(--u));min-width:36px}
+.stage.p .stp output{min-width:calc(5.6*var(--u));font-size:calc(1.8*var(--u))}
 </style>
 <section class="scr" id="home">
  <div class="h">
@@ -81,17 +124,25 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
    <h1>刮刮猜圖趣</h1>
    <p>刮開銀色塗層，猜猜下面藏著什麼！</p>
    <div class="demo" aria-label="試刮區"><div class="pic"><img id="dImg" alt=""></div><canvas id="dcv" width="400" height="400"></canvas><div class="ph" id="dhand" style="width:calc(5.5*var(--u));height:calc(5.5*var(--u))"></div></div>
-      <span class="credit">圖片：Twemoji · CC BY 4.0　<button class="link" data-go="license">授權說明</button></span>
    <span class="credit">設計：<a class="dl" href="https://www.facebook.com/mpotkevin" target="_blank" rel="noopener">職能治療師 - 鄭凱文</a></span>
+  </div>
+  <div class="set">
+   <b class="sumh">目前設定</b>
+   <div class="sum" id="sum"></div>
+   <button class="setb" id="openSet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12h2.6M18.9 12h2.6M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>調整設定</button>
+   <button class="big go" id="start">開始遊戲</button>
    <div class="row2">
     <button class="lic" data-go="mine">上傳圖片</button>
     <button class="lic" data-go="license">圖片授權</button>
     <button class="icon fs" aria-label="全螢幕"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
    </div>
   </div>
-  <div class="set">
-   <div id="opts" style="display:flex;flex-direction:column;gap:calc(.9*var(--u))"></div>
-   <button class="big go" id="start">開始遊戲</button>
+ </div>
+ <div class="sheet" id="sheet" hidden>
+  <div class="sheetIn" role="dialog" aria-modal="true" aria-label="遊戲設定">
+   <b class="shh">遊戲設定</b>
+   <div id="opts" style="display:flex;flex-direction:column;gap:calc(.9*var(--u));overflow:auto;min-height:0;flex:1 1 auto;padding:2px"></div>
+   <button class="big go" id="shDone">完成</button>
   </div>
  </div>
 </section>
@@ -111,7 +162,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
 .bar{grid-area:bar;position:relative;height:calc(3.2*var(--u));border-radius:99px;background:#0003;overflow:hidden}
 .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--gold);transition:width .3s}
 .bar span{position:relative;display:block;text-align:center;font-weight:900;font-size:calc(1.8*var(--u));line-height:calc(3.2*var(--u));color:#fff;text-shadow:0 1px 2px #0008}
-.tools{grid-area:tools;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(.9*var(--u))}
+.tools{grid-area:tools;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:max(6px,calc(.9*var(--u)))}
 .tools button{background:var(--panel);border-radius:calc(1.2*var(--u));padding:calc(.6*var(--u)) 0 calc(.5*var(--u));display:flex;flex-direction:column;align-items:center;gap:calc(.2*var(--u));font-weight:700;font-size:calc(1.7*var(--u));min-height:44px;line-height:1.2}
 .tools svg{width:calc(4.4*var(--u));height:calc(4.4*var(--u))}
 .tools small{font-size:calc(1.4*var(--u));color:var(--mut);font-weight:500}
@@ -120,8 +171,12 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
 .chw{grid-area:ch;display:flex;flex-direction:column;gap:calc(.9*var(--u))}
 .q{display:flex;align-items:center;gap:calc(1*var(--u));color:#fff;font-size:calc(2.8*var(--u));font-weight:900}
 .q .icon{width:calc(4.6*var(--u));height:calc(4.6*var(--u))}
-.ch{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(1*var(--u))}
+.ch{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:max(8px,calc(1*var(--u)))}
 .ch .c{position:relative;background:var(--panel);border-radius:calc(1.4*var(--u));font-size:calc(3.2*var(--u));font-weight:900;padding:calc(.8*var(--u)) calc(1.4*var(--u)) calc(.8*var(--u)) calc(1.4*var(--u));min-height:48px;box-shadow:0 calc(.45*var(--u)) 0 #0003;text-align:left}
+.ch .c{display:flex;align-items:center;gap:calc(1*var(--u))}
+.ch .c .num{flex:none;display:grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:var(--stage);color:#fff;font-style:normal;font-size:.62em;font-weight:900;line-height:1}
+.ch .c.yes .num{background:#fff;color:var(--ok)}.ch .c.no .num{background:#fff;color:var(--no)}
+.ch .c .t{min-width:0;overflow-wrap:anywhere}
 .ch .c:active{transform:translateY(calc(.3*var(--u)))}
 .ch .c .say{position:absolute;right:calc(.8*var(--u));top:50%;translate:0 -50%;width:calc(3.8*var(--u));height:calc(3.8*var(--u));min-width:32px;min-height:32px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
 .ch .c .say svg{width:60%;height:60%}
@@ -155,8 +210,23 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
 .grp p{margin:0;width:100%;font-size:calc(2.8*var(--u));font-weight:900;line-height:1.3}
 .grp .big{font-size:calc(2.4*var(--u));padding:calc(1*var(--u)) calc(2.2*var(--u))}
 .grp .big:disabled{opacity:.5}
-.stage.p #game .g{grid-template-columns:1fr;grid-template-rows:auto auto auto auto 1fr auto;grid-template-areas:"head" "card" "bar" "tools" "ch" "foot";row-gap:calc(1.2*var(--u))}
-.stage.p .card{width:calc(48*var(--u));justify-self:center}
+.stage.p #game .g{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"head" "card" "bar" "tools" "ch" "foot";align-content:center;row-gap:calc(1*var(--u))}
+.stage.p .card{width:var(--card);height:var(--card);max-width:100%;aspect-ratio:auto;align-self:start;justify-self:center}
+.stage.p .q{display:none}
+.stage.p .tools small{display:none}
+.stage.p .ch{grid-auto-rows:calc(6.2*var(--u))}
+.stage.p .foot .hint{display:none}
+.stage.p .foot{justify-content:center}
+.stage.p .grp{grid-row:span 2;min-height:0;padding:calc(1*var(--u));gap:calc(1*var(--u))}
+.stage.p .grp p{font-size:calc(2.1*var(--u))}
+.stage.p .grp .big{font-size:calc(2*var(--u));padding:calc(.8*var(--u)) calc(1.6*var(--u))}
+.stage.p .head{font-size:calc(1.8*var(--u));gap:calc(.7*var(--u))}
+.stage.p .pill{padding-inline:calc(.9*var(--u))}
+.stage.p .head .icon{width:calc(4.4*var(--u));height:calc(4.4*var(--u))}
+.stage.p .e{padding:calc(2.6*var(--u)) calc(2.4*var(--u))}
+.stage.p .e h2{font-size:calc(4.6*var(--u))}
+.stage.p .e .num{font-size:calc(6*var(--u))}
+.stage.p .e p{font-size:calc(2.2*var(--u))}
 </style>
 <section class="scr" id="game" hidden>
  <div class="g">
@@ -296,13 +366,6 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transi
  </div>
 </section>
 
-<!-- 直式提示 -->
-<style>
-.rot{position:absolute;left:50%;bottom:calc(1.2*var(--u));translate:-50% 0;background:#000b;color:#fff;font-size:calc(1.9*var(--u));font-weight:700;padding:calc(.7*var(--u)) calc(1.6*var(--u));border-radius:99px;white-space:nowrap;display:none;pointer-events:none}
-.stage.p .rot.show{display:block;animation:fade 4s forwards}
-@keyframes fade{80%{opacity:1}to{opacity:0}}
-</style>
-<div class="rot" id="rot">把裝置橫放，畫面會更大</div>
 <style>
 .toast{position:absolute;left:50%;bottom:calc(2.4*var(--u));translate:-50% 0;z-index:20;background:#000d;color:#fff;font-size:calc(2*var(--u));font-weight:700;padding:calc(.8*var(--u)) calc(2*var(--u));border-radius:99px;max-width:90%;text-align:center;pointer-events:none;opacity:0;transition:opacity .25s}
 .toast.on{opacity:1}
@@ -341,19 +404,22 @@ S.count=clampN(S.count,5,30,10);S.secs=clampN(S.secs,5,30,15);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const stepper=(id,val,unit,name,dim)=>`<div class="stp${dim?' dim':''}"><button data-st="${id}" data-d="-1" aria-label="減少${name}">−</button><input type="range" id="${id}" min="5" max="30" step="1" value="${val}" aria-label="${name}"><output id="${id}O">${val} ${unit}</output><button data-st="${id}" data-d="1" aria-label="增加${name}">＋</button></div>`;
 const seg=(k,l,o)=>`<div class="seg" role="radiogroup" aria-label="${l}">${o.map(([v,t])=>`<button role="radio" data-k="${k}" data-v="${v}" aria-checked="${String(S[k])===String(v)}">${t}</button>`).join('')}</div>`;
-function renderOpts(){
+function renderSum(){const nm=MINE.filter(m=>m.zh.trim()).length;
+ const rows=[['誰來刮',S.who==='me'?'我自己刮':'電腦幫我刮'],['時間',S.tmode==='none'?'不限時':S.tmode==='rnd'?'隨機秒數':`每題 ${S.secs} 秒`],['題數',`${S.count} 題`],['答案選項',S.opts?`${S.opts} 個選項`:'不給選項'],['圖片',S.src==='builtin'?'內建圖片':S.src==='mine'?`我的圖片（${nm} 張）`:'內建加我的']];
+ $('#sum').innerHTML=rows.map(([a,b])=>`<div class="sr"><span>${a}</span><b>${esc(b)}</b></div>`).join('')}
+function renderOpts(){renderSum();
  const nm=MINE.filter(m=>m.zh.trim()).length;
  $('#opts').innerHTML=
   `<div class="opt"><b>誰來刮</b>${seg('who','誰來刮',[['me','我自己刮'],['cpu','電腦幫我刮']])}</div>`+
   `<div class="opt"><b>時間</b><div class="tcol">${seg('tmode','時間',[['none','不限時'],['rnd','隨機秒數'],['fix','自己設定']])}${stepper('secs',S.secs,'秒','秒數',S.tmode!=='fix')}</div></div>`+
   `<div class="opt"><b>題數</b>${stepper('cnt',S.count,'題','題數')}</div>`+
   `<div class="opt"><b>答案選項</b>${seg('opts','答案選項',[[3,'3 個'],[4,'4 個'],[0,'不給選項']])}</div>`+
-  `<div class="opt"><b>圖片</b>${seg('src','圖片',[['builtin','內建 30 張'],['mine',`我的圖片 ${nm}`],['mix','混合']])}</div>`;
+  `<div class="opt"><b>圖片</b>${seg('src','圖片',[['builtin','內建圖片'],['mine',`我的 ${nm} 張`],['mix','混合']])}</div>`;
 }
 function setNum(id,v){
  if(id==='cnt'){S.count=clampN(v,5,30,10);v=S.count}
  else{S.secs=clampN(v,5,30,15);v=S.secs;if(S.tmode!=='fix'){S.tmode='fix';$$('[data-k=tmode]').forEach(b=>b.setAttribute('aria-checked',b.dataset.v==='fix'));$('#secs').parentNode.classList.remove('dim')}}
- save();const r=$('#'+id),o=$('#'+id+'O');if(r&&+r.value!==v)r.value=v;if(o)o.textContent=v+(id==='cnt'?' 題':' 秒');
+ save();renderSum();const r=$('#'+id),o=$('#'+id+'O');if(r&&+r.value!==v)r.value=v;if(o)o.textContent=v+(id==='cnt'?' 題':' 秒');
 }
 $('#opts').addEventListener('click',e=>{const d=e.target.closest('button[data-st]');if(d){const id=d.dataset.st;setNum(id,(id==='cnt'?S.count:S.secs)+ +d.dataset.d);sfx.tick();return}const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k,v=b.dataset.v;S[k]=isNaN(+v)?v:+v;save();renderOpts();sfx.tick()});
 $('#opts').addEventListener('input',e=>{if(e.target.id==='cnt'||e.target.id==='secs')setNum(e.target.id,+e.target.value)});
@@ -435,18 +501,19 @@ function nextQ(){
  sc.reset();$('#img').src=it.src;$('#img').classList.toggle('photo',!!it.custom);$('#pic').style.background=CATBG[it.cat];
  $('#res').hidden=true;$('#mask').hidden=true;
  renderCh();
- $('#qn').textContent=`${G.i+1} / ${G.list.length} 題`;updScore();
+ $('#qn').textContent=`${G.i+1}/${G.list.length} 題`;updScore();
  setBar(0);
  const tm=$('#tm');tm.hidden=!T;tm.classList.remove('hot');
- if(T){tm.textContent=`⏱ ${T} 秒`;tmr=setInterval(()=>{G.q.t--;tm.textContent=`⏱ ${Math.max(0,G.q.t)} 秒`;tm.classList.toggle('hot',G.q.t<=5);if(G.q.t<=5&&G.q.t>0)tone(880,0,.05,'sine',.06);if(G.q.t<=0)timeUp()},1000)}
+ if(T){tm.textContent=`⏱${T}秒`;tmr=setInterval(()=>{G.q.t--;tm.textContent=`⏱${Math.max(0,G.q.t)}秒`;tm.classList.toggle('hot',G.q.t<=5);if(G.q.t<=5&&G.q.t>0)tone(880,0,.05,'sine',.06);if(G.q.t<=0)timeUp()},1000)}
  meter=setInterval(()=>{if(sc.dirty&&!G.q.done)setBar(sc.ratio())},300);
  if(G.cpu)startCpu();
 }
-function updScore(){$('#sc').textContent=G.group?`猜對 ${G.right} 題`:`${G.score} 分`}
+function updScore(){$('#sc').textContent=G.group?`猜對${G.right}題`:`${G.score} 分`}
 function renderCh(){
  const q=G.q;
+ $('#peek').hidden=G.group&&!q.hint;
  if(G.group&&!q.hint){$('#ch').innerHTML=`<div class="grp"><p>大家一起猜！說出你的答案</p><button class="big go" data-a="hint">給提示選項</button><button class="big" data-a="rev">揭曉答案</button></div>`;return}
- $('#ch').innerHTML=q.ch.map((c,i)=>`<button class="c${c.zh.length>8?' l2':c.zh.length>4?' l1':''}" data-i="${i}" aria-label="${esc(c.zh)}">${esc(c.zh)}</button>`).join('');
+ $('#ch').innerHTML=q.ch.map((c,i)=>`<button class="c${c.zh.length>8?' l2':c.zh.length>4?' l1':''}" data-i="${i}" aria-label="${i+1}. ${esc(c.zh)}"><i class="num">${i+1}</i><span class="t">${esc(c.zh)}</span></button>`).join('');
 }
 function setBar(r){G.q&&(G.q.r=r);$('#barI').style.width=(r*100).toFixed(0)+'%';$('#barT').textContent=`已刮開 ${Math.round(r*100)}%`}
 function stopLoops(){clearInterval(tmr);clearInterval(meter);cancelAnimationFrame(raf);$('#hand').classList.remove('on')}
@@ -522,6 +589,11 @@ $('#peek').addEventListener('click',()=>{if(!G||G.q.done)return;if(G.q.timeup)re
 $('#quit').addEventListener('click',()=>{stopLoops();G=null;show('home')});
 $('#again').addEventListener('click',startGame);
 $('#start').addEventListener('click',startGame);
+$('#openSet').addEventListener('click',()=>{renderOpts();$('#sheet').hidden=false;$('#shDone').focus({preventScroll:true})});
+const closeSheet=()=>{$('#sheet').hidden=true;renderSum();$('#openSet').focus({preventScroll:true})};
+$('#shDone').addEventListener('click',closeSheet);
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)closeSheet()});
 
 function endGame(){
  stopLoops();const n=G.list.length,ratio=G.right/n,stars=ratio>=.9?3:ratio>=.6?2:ratio>0?1:0;
@@ -596,11 +668,12 @@ function show(id){
 const stage=$('#stage');
 function fit(){
  const vv=window.visualViewport,vw=vv?vv.width:innerWidth,vh=vv?vv.height:innerHeight;
- const pad=Math.min(vw,vh)>700?32:12,w=vw-pad,h=vh-pad,p=vw/vh<.85;let W,H;
- if(p){W=Math.min(w,h*9/16);H=W*16/9}else{W=Math.min(w,h*16/9);H=W*9/16}
- stage.style.width=W+'px';stage.style.height=H+'px';stage.classList.toggle('p',p);
- stage.style.setProperty('--u',(p?W/56.25:W/100)+'px');
- const rot=$('#rot');if(p&&vw<900){rot.classList.remove('show');void rot.offsetWidth;rot.classList.add('show')}
+ const cs=getComputedStyle(document.body),pd=k=>parseFloat(cs[k])||0;
+ const pad=Math.min(vw,vh)>700?32:12,w=vw-pd('paddingLeft')-pd('paddingRight')-pad,h=vh-pd('paddingTop')-pd('paddingBottom')-pad,p=vw/vh<.85;let W,H;
+ if(p){W=Math.min(w,h*.78);H=h}else{H=Math.min(h,w*9/16);W=Math.min(w,H*2)}
+ stage.style.width=W+'px';stage.style.height=H+'px';stage.classList.toggle('p',p);stage.classList.toggle('sm',!p&&H<430);
+ const u=p?Math.min(W/40,H/72):Math.min(W/100,H/56.25);stage.style.setProperty('--u',u+'px');
+ stage.style.setProperty('--card',Math.max(24*u,Math.min(36*u,H-45*u,W-5*u))+'px');
 }
 let ft=0;const onRs=()=>{clearTimeout(ft);ft=setTimeout(fit,60)};
 addEventListener('resize',onRs);window.visualViewport&&visualViewport.addEventListener('resize',onRs);
